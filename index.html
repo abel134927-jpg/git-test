@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>My Todos</h1>
+      <p class="subtitle">管理你的每日任務</p>
+    </header>
+
+    <form class="todo-form" id="todoForm">
+      <input
+        type="text"
+        id="todoInput"
+        class="todo-input"
+        placeholder="輸入新的待辦事項..."
+        autocomplete="off"
+      >
+      <button type="submit" class="add-btn">新增</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="active">進行中</button>
+      <button class="filter-btn" data-filter="completed">已完成</button>
+    </div>
+
+    <ul class="todo-list" id="todoList"></ul>
+
+    <footer class="footer" id="footer">
+      <span id="todoCount">0 個項目</span>
+      <button class="clear-btn" id="clearCompleted">清除已完成</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
